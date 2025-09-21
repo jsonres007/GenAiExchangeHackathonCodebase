@@ -1,0 +1,281 @@
+{
+  "common": {
+    "appName": "TripPlannerAI",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "save": "Save",
+    "cancel": "Cancel",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "view": "View",
+    "book": "Book",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "planTrip": "Plan Trip",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Logout",
+    "login": "Login",
+    "register": "Register"
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome Back",
+      "subtitle": "Sign in to continue to TripPlannerAI",
+      "email": "Email Address",
+      "password": "Password",
+      "forgotPassword": "Forgot password?",
+      "noAccount": "Don't have an account? Sign Up",
+      "signIn": "Sign In",
+      "signingIn": "Signing in...",
+      "or": "OR",
+      "googleLogin": "Google",
+      "facebookLogin": "Facebook"
+    },
+    "register": {
+      "title": "Create Account",
+      "subtitle": "Join TripPlannerAI to start planning your dream trips",
+      "email": "Email Address",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "fullName": "Full Name",
+      "createAccount": "Create Account",
+      "creatingAccount": "Creating Account...",
+      "haveAccount": "Already have an account? Sign In",
+      "steps": {
+        "accountDetails": "Account Details",
+        "personalInfo": "Personal Information",
+        "preferences": "Preferences"
+      }
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Your Dream Trip, Planned by AI",
+      "subtitle": "Personalized travel itineraries tailored to your interests, budget, and preferences. Discover, plan, and book your perfect trip with just a few clicks.",
+      "cta": "Start Planning"
+    },
+    "features": {
+      "title": "Why Choose TripPlannerAI?",
+      "subtitle": "Our AI-powered platform makes trip planning effortless and personalized",
+      "aiRecommendations": {
+        "title": "AI-Powered Recommendations",
+        "description": "Get personalized trip recommendations based on your interests, budget, and travel style."
+      },
+      "dynamicItineraries": {
+        "title": "Dynamic Itineraries",
+        "description": "Create flexible itineraries that adapt to weather changes, local events, and your preferences."
+      },
+      "seamlessBooking": {
+        "title": "Seamless Booking",
+        "description": "Book your entire trip with just one click after finalizing your perfect itinerary."
+      },
+      "multilingualSupport": {
+        "title": "Multilingual Support",
+        "description": "Plan your trip in your preferred language with our multilingual interface."
+      },
+      "localInsights": {
+        "title": "Local Insights",
+        "description": "Discover hidden gems and authentic experiences with local recommendations."
+      },
+      "realTimeUpdates": {
+        "title": "Real-time Updates",
+        "description": "Stay informed with real-time updates on weather, events, and travel conditions."
+      }
+    },
+    "destinations": {
+      "title": "Popular Destinations",
+      "subtitle": "Explore some of India's most beloved travel destinations"
+    },
+    "cta": {
+      "title": "Ready to Plan Your Dream Trip?",
+      "subtitle": "Join thousands of travelers who have discovered their perfect itinerary with TripPlannerAI. Sign up today and start planning your next adventure!",
+      "button": "Get Started for Free"
+    }
+  },
+  "dashboard": {
+    "title": "My Trips",
+    "newTrip": "Plan New Trip",
+    "noTrips": {
+      "title": "You don't have any trips yet",
+      "subtitle": "Start planning your first adventure with TripPlannerAI",
+      "button": "Plan Your First Trip"
+    },
+    "tripCard": {
+      "planning": "Planning",
+      "booked": "Booked",
+      "notBooked": "Not booked yet",
+      "confirmed": "Trip confirmed",
+      "viewDetails": "View Details"
+    }
+  },
+  "newTrip": {
+    "title": "Plan Your Trip",
+    "steps": {
+      "basicDetails": "Basic Details",
+      "preferences": "Preferences",
+      "review": "Review"
+    },
+    "form": {
+      "tripTitle": "Trip Title",
+      "destination": "Destination",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "travelers": "Number of Travelers",
+      "budget": "Budget (₹)",
+      "interests": "Interests",
+      "accommodation": "Accommodation Preferences",
+      "transportation": "Transportation Preferences",
+      "dietary": "Dietary Restrictions",
+      "activityLevel": "Activity Level"
+    },
+    "review": {
+      "tripDetails": "Trip Details",
+      "preferences": "Preferences"
+    },
+    "buttons": {
+      "createTrip": "Create Trip",
+      "creatingTrip": "Creating Trip..."
+    }
+  },
+  "itineraryBuilder": {
+    "title": "Create Itinerary",
+    "generateButton": "Generate with AI",
+    "generatingButton": "Generating...",
+    "saveButton": "Save Itinerary",
+    "savingButton": "Saving...",
+    "generatingTitle": "Creating Your Perfect Itinerary",
+    "generatingSubtitle": "Our AI is analyzing your preferences, local attractions, weather forecasts, and more to create a personalized itinerary for your trip.",
+    "dayTabs": {
+      "day": "Day"
+    },
+    "timeOfDay": {
+      "morning": "Morning",
+      "afternoon": "Afternoon",
+      "evening": "Evening"
+    },
+    "addActivity": "Add Activity",
+    "noEveningActivities": "No evening activities planned",
+    "sections": {
+      "accommodation": "Accommodation Recommendations",
+      "transportation": "Transportation Options"
+    },
+    "preferences": {
+      "title": "Additional Preferences",
+      "subtitle": "Customize your itinerary generation by selecting additional preferences:",
+      "localCuisine": "Include Local Cuisine",
+      "culturalActivities": "Include Cultural Activities",
+      "natureActivities": "Include Nature Activities",
+      "nightlife": "Include Nightlife",
+      "budgetFocus": "Budget Focus",
+      "yes": "Yes",
+      "no": "No",
+      "budget": "Budget",
+      "balanced": "Balanced",
+      "luxury": "Luxury"
+    }
+  },
+  "checkout": {
+    "title": "Complete Your Booking",
+    "steps": {
+      "reviewBooking": "Review Booking",
+      "contactInfo": "Contact Information",
+      "payment": "Payment"
+    },
+    "bookingSummary": {
+      "title": "Booking Summary",
+      "tripDetails": "Trip Details",
+      "destination": "Destination:",
+      "dates": "Dates:",
+      "travelers": "Travelers:",
+      "bookingDetails": "Booking Details",
+      "accommodation": "Accommodation",
+      "transportation": "Transportation",
+      "total": "Total"
+    },
+    "contactInfo": {
+      "title": "Contact Information",
+      "fullName": "Full Name",
+      "email": "Email",
+      "phone": "Phone Number"
+    },
+    "payment": {
+      "title": "Payment Method",
+      "cardPayment": "Credit/Debit Card",
+      "cardNumber": "Card Number",
+      "cardholderName": "Cardholder Name",
+      "expiryDate": "Expiry Date",
+      "cvv": "CVV",
+      "upiPayment": "UPI",
+      "upiId": "UPI ID",
+      "netBanking": "Net Banking",
+      "selectBank": "Select Bank",
+      "summary": "Payment Summary",
+      "totalAmount": "Total Amount:",
+      "proceedToPayment": "Proceed to Payment",
+      "completePayment": "Complete Payment",
+      "processing": "Processing..."
+    }
+  },
+  "bookingConfirmation": {
+    "title": "Booking Confirmed!",
+    "subtitle": "Your trip has been successfully booked.",
+    "bookingReference": "Booking Reference:",
+    "sections": {
+      "tripDetails": "Trip Details",
+      "destination": "Destination:",
+      "travelDates": "Travel Dates:",
+      "travelers": "Travelers:",
+      "bookingDate": "Booking Date:",
+      "accommodation": "Accommodation",
+      "type": "Type:",
+      "address": "Address:",
+      "checkIn": "Check-in:",
+      "checkOut": "Check-out:",
+      "confirmation": "Confirmation #:",
+      "transportation": "Transportation",
+      "provider": "Provider:",
+      "pickupLocation": "Pickup Location:",
+      "pickupDate": "Pickup Date:",
+      "returnDate": "Return Date:",
+      "activities": "Activities",
+      "date": "Date:",
+      "time": "Time:",
+      "location": "Location:",
+      "paymentSummary": "Payment Summary",
+      "totalAmountPaid": "Total Amount Paid",
+      "paymentMethod": "Payment Method:",
+      "paymentStatus": "Payment Status:"
+    },
+    "actions": {
+      "emailItinerary": "Email Itinerary",
+      "printItinerary": "Print Itinerary",
+      "shareItinerary": "Share Itinerary",
+      "backToDashboard": "Back to Dashboard"
+    }
+  },
+  "profile": {
+    "title": "My Profile",
+    "personalInfo": "Personal Information",
+    "travelPreferences": "Travel Preferences",
+    "paymentMethods": "Payment Methods",
+    "bookingHistory": "Booking History",
+    "settings": "Settings",
+    "language": "Language",
+    "notifications": "Notifications",
+    "darkMode": "Dark Mode",
+    "saveChanges": "Save Changes",
+    "savingChanges": "Saving..."
+  }
+}

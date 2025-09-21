@@ -1,0 +1,164 @@
+{
+  "common": {
+    "appName": "ট্রিপ প্ল্যানার এআই",
+    "loading": "লোড হচ্ছে...",
+    "error": "একটি ত্রুটি ঘটেছে",
+    "success": "সফল!",
+    "save": "সংরক্ষণ করুন",
+    "cancel": "বাতিল করুন",
+    "edit": "সম্পাদনা করুন",
+    "delete": "মুছুন",
+    "back": "পিছনে",
+    "next": "পরবর্তী",
+    "submit": "জমা দিন",
+    "search": "অনুসন্ধান করুন",
+    "filter": "ফিল্টার করুন",
+    "sort": "সাজান",
+    "view": "দেখুন",
+    "yes": "হ্যাঁ",
+    "no": "না",
+    "close": "বন্ধ করুন"
+  },
+  "auth": {
+    "login": "লগইন করুন",
+    "logout": "লগআউট করুন",
+    "register": "নিবন্ধন করুন",
+    "forgotPassword": "পাসওয়ার্ড ভুলে গেছেন?",
+    "resetPassword": "পাসওয়ার্ড রিসেট করুন",
+    "email": "ইমেইল",
+    "password": "পাসওয়ার্ড",
+    "confirmPassword": "পাসওয়ার্ড নিশ্চিত করুন",
+    "name": "নাম",
+    "alreadyHaveAccount": "ইতিমধ্যে একটি অ্যাকাউন্ট আছে?",
+    "dontHaveAccount": "অ্যাকাউন্ট নেই?",
+    "createAccount": "অ্যাকাউন্ট তৈরি করুন",
+    "loginSuccess": "সফলভাবে লগইন করেছেন!",
+    "registerSuccess": "সফলভাবে নিবন্ধিত হয়েছে!",
+    "logoutSuccess": "সফলভাবে লগআউট করেছেন!",
+    "passwordResetSent": "পাসওয়ার্ড রিসেট ইমেইল পাঠানো হয়েছে!"
+  },
+  "navigation": {
+    "home": "হোম",
+    "dashboard": "ড্যাশবোর্ড",
+    "trips": "ভ্রমণ",
+    "newTrip": "নতুন ভ্রমণ",
+    "profile": "প্রোফাইল",
+    "settings": "সেটিংস",
+    "help": "সাহায্য",
+    "about": "আমাদের সম্পর্কে"
+  },
+  "home": {
+    "hero": {
+      "title": "এআই দিয়ে আপনার স্বপ্নের ভ্রমণ পরিকল্পনা করুন",
+      "subtitle": "আমাদের এআই সহায়ক আপনার পছন্দ অনুযায়ী ব্যক্তিগতকৃত ভ্রমণ পরিকল্পনা তৈরি করতে সাহায্য করে",
+      "cta": "এখনই পরিকল্পনা শুরু করুন"
+    },
+    "features": {
+      "title": "আমাদের বৈশিষ্ট্য",
+      "ai": {
+        "title": "এআই পরিকল্পনা",
+        "description": "আমরা আপনার পছন্দের উপর ভিত্তি করে ব্যক্তিগতকৃত ভ্রমণ পরিকল্পনা তৈরি করতে এআই প্রযুক্তি ব্যবহার করি"
+      },
+      "itinerary": {
+        "title": "ভ্রমণসূচি বিল্ডার",
+        "description": "আপনার ভ্রমণের জন্য একটি বিস্তারিত ভ্রমণসূচি তৈরি করুন এবং কাস্টমাইজ করুন"
+      },
+      "booking": {
+        "title": "একীভূত বুকিং",
+        "description": "ফ্লাইট, হোটেল এবং অ্যাক্টিভিটি একই জায়গায় বুক করুন"
+      }
+    },
+    "testimonials": {
+      "title": "গ্রাহকদের মতামত",
+      "more": "আরও রিভিউ দেখুন"
+    },
+    "cta": {
+      "title": "আপনার পরবর্তী ভ্রমণের জন্য প্রস্তুত?",
+      "subtitle": "আজই আমাদের সাথে যোগ দিন এবং আপনার স্বপ্নের ভ্রমণ তৈরি করুন",
+      "button": "বিনামূল্যে শুরু করুন"
+    }
+  },
+  "dashboard": {
+    "welcome": "স্বাগতম, {{name}}!",
+    "upcomingTrips": "আসন্ন ভ্রমণ",
+    "pastTrips": "অতীত ভ্রমণ",
+    "noTrips": "কোন ভ্রমণ নেই",
+    "createTrip": "নতুন ভ্রমণ তৈরি করুন",
+    "tripStats": "ভ্রমণ পরিসংখ্যান",
+    "totalTrips": "মোট ভ্রমণ",
+    "countriesVisited": "পরিদর্শিত দেশ",
+    "upcomingBookings": "আসন্ন বুকিং"
+  },
+  "trips": {
+    "newTrip": "নতুন ভ্রমণ",
+    "editTrip": "ভ্রমণ সম্পাদনা করুন",
+    "tripDetails": "ভ্রমণের বিবরণ",
+    "destination": "গন্তব্য",
+    "dates": "তারিখ",
+    "startDate": "শুরুর তারিখ",
+    "endDate": "শেষের তারিখ",
+    "duration": "সময়কাল",
+    "travelers": "ভ্রমণকারী",
+    "budget": "বাজেট",
+    "preferences": "পছন্দ",
+    "activities": "কার্যক্রম",
+    "accommodation": "আবাসন",
+    "transportation": "পরিবহন",
+    "itinerary": "ভ্রমণসূচি",
+    "day": "দিন {{number}}",
+    "morning": "সকাল",
+    "afternoon": "দুপুর",
+    "evening": "সন্ধ্যা",
+    "generateItinerary": "ভ্রমণসূচি তৈরি করুন",
+    "regenerate": "পুনরায় তৈরি করুন",
+    "saveItinerary": "ভ্রমণসূচি সংরক্ষণ করুন",
+    "bookNow": "এখনই বুক করুন",
+    "share": "শেয়ার করুন",
+    "export": "এক্সপোর্ট করুন",
+    "print": "প্রিন্ট করুন"
+  },
+  "booking": {
+    "checkout": "চেকআউট",
+    "paymentDetails": "পেমেন্ট বিবরণ",
+    "cardNumber": "কার্ড নম্বর",
+    "cardholderName": "কার্ডধারীর নাম",
+    "expiryDate": "মেয়াদ শেষের তারিখ",
+    "cvv": "CVV",
+    "billingAddress": "বিলিং ঠিকানা",
+    "confirmBooking": "বুকিং নিশ্চিত করুন",
+    "bookingConfirmed": "বুকিং নিশ্চিত হয়েছে!",
+    "bookingReference": "বুকিং রেফারেন্স",
+    "bookingDetails": "বুকিং বিবরণ",
+    "totalPrice": "মোট মূল্য",
+    "includesFlights": "ফ্লাইট অন্তর্ভুক্ত",
+    "includesHotels": "হোটেল অন্তর্ভুক্ত",
+    "includesActivities": "অ্যাক্টিভিটি অন্তর্ভুক্ত"
+  },
+  "profile": {
+    "personalInfo": "ব্যক্তিগত তথ্য",
+    "fullName": "পুরো নাম",
+    "email": "ইমেইল",
+    "phone": "ফোন",
+    "address": "ঠিকানা",
+    "preferences": "পছন্দ",
+    "paymentMethods": "পেমেন্ট পদ্ধতি",
+    "addPaymentMethod": "পেমেন্ট পদ্ধতি যোগ করুন",
+    "notifications": "নোটিফিকেশন",
+    "newsletter": "নিউজলেটার",
+    "language": "ভাষা",
+    "currency": "মুদ্রা",
+    "deleteAccount": "অ্যাকাউন্ট মুছুন",
+    "changePassword": "পাসওয়ার্ড পরিবর্তন করুন"
+  },
+  "errors": {
+    "required": "এই ফিল্ডটি প্রয়োজনীয়",
+    "invalidEmail": "অবৈধ ইমেইল ঠিকানা",
+    "passwordMismatch": "পাসওয়ার্ড মিলছে না",
+    "passwordLength": "পাসওয়ার্ড কমপক্ষে 8 অক্ষরের হতে হবে",
+    "invalidDate": "অবৈধ তারিখ",
+    "endDateBeforeStart": "শেষের তারিখ শুরুর তারিখের আগে হতে পারে না",
+    "serverError": "সার্ভার ত্রুটি। অনুগ্রহ করে পরে আবার চেষ্টা করুন।",
+    "networkError": "নেটওয়ার্ক ত্রুটি। অনুগ্রহ করে আপনার সংযোগ পরীক্ষা করুন।",
+    "authError": "প্রমাণীকরণ ত্রুটি। অনুগ্রহ করে আবার লগইন করুন।"
+  }
+}

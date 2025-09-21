@@ -1,0 +1,281 @@
+{
+  "common": {
+    "appName": "TripPlannerAI",
+    "loading": "लोड हो रहा है...",
+    "error": "एक त्रुटि हुई",
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "back": "वापस",
+    "next": "अगला",
+    "submit": "जमा करें",
+    "edit": "संपादित करें",
+    "delete": "हटाएं",
+    "search": "खोजें",
+    "filter": "फ़िल्टर",
+    "sort": "क्रमबद्ध करें",
+    "view": "देखें",
+    "book": "बुक करें",
+    "confirm": "पुष्टि करें",
+    "yes": "हां",
+    "no": "नहीं"
+  },
+  "navigation": {
+    "home": "होम",
+    "dashboard": "डैशबोर्ड",
+    "planTrip": "यात्रा की योजना बनाएं",
+    "profile": "प्रोफ़ाइल",
+    "settings": "सेटिंग्स",
+    "logout": "लॉगआउट",
+    "login": "लॉगिन",
+    "register": "रजिस्टर करें"
+  },
+  "auth": {
+    "login": {
+      "title": "वापसी पर स्वागत है",
+      "subtitle": "TripPlannerAI जारी रखने के लिए साइन इन करें",
+      "email": "ईमेल पता",
+      "password": "पासवर्ड",
+      "forgotPassword": "पासवर्ड भूल गए?",
+      "noAccount": "खाता नहीं है? साइन अप करें",
+      "signIn": "साइन इन करें",
+      "signingIn": "साइन इन हो रहा है...",
+      "or": "या",
+      "googleLogin": "गूगल",
+      "facebookLogin": "फेसबुक"
+    },
+    "register": {
+      "title": "खाता बनाएं",
+      "subtitle": "अपनी सपनों की यात्रा की योजना बनाना शुरू करने के लिए TripPlannerAI से जुड़ें",
+      "email": "ईमेल पता",
+      "password": "पासवर्ड",
+      "confirmPassword": "पासवर्ड की पुष्टि करें",
+      "fullName": "पूरा नाम",
+      "createAccount": "खाता बनाएं",
+      "creatingAccount": "खाता बन रहा है...",
+      "haveAccount": "पहले से ही खाता है? साइन इन करें",
+      "steps": {
+        "accountDetails": "खाता विवरण",
+        "personalInfo": "व्यक्तिगत जानकारी",
+        "preferences": "प्राथमिकताएं"
+      }
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "आपकी सपनों की यात्रा, AI द्वारा योजनाबद्ध",
+      "subtitle": "आपकी रुचियों, बजट और प्राथमिकताओं के अनुसार व्यक्तिगत यात्रा कार्यक्रम। बस कुछ क्लिक के साथ अपनी परफेक्ट यात्रा की खोज करें, योजना बनाएं और बुक करें।",
+      "cta": "योजना बनाना शुरू करें"
+    },
+    "features": {
+      "title": "TripPlannerAI क्यों चुनें?",
+      "subtitle": "हमारा AI-संचालित प्लेटफॉर्म यात्रा की योजना बनाना आसान और व्यक्तिगत बनाता है",
+      "aiRecommendations": {
+        "title": "AI-संचालित अनुशंसाएं",
+        "description": "अपनी रुचियों, बजट और यात्रा शैली के आधार पर व्यक्तिगत यात्रा अनुशंसाएं प्राप्त करें।"
+      },
+      "dynamicItineraries": {
+        "title": "गतिशील यात्रा कार्यक्रम",
+        "description": "मौसम परिवर्तन, स्थानीय कार्यक्रमों और आपकी प्राथमिकताओं के अनुकूल लचीले यात्रा कार्यक्रम बनाएं।"
+      },
+      "seamlessBooking": {
+        "title": "सहज बुकिंग",
+        "description": "अपने परफेक्ट यात्रा कार्यक्रम को अंतिम रूप देने के बाद बस एक क्लिक के साथ अपनी पूरी यात्रा बुक करें।"
+      },
+      "multilingualSupport": {
+        "title": "बहुभाषी समर्थन",
+        "description": "हमारे बहुभाषी इंटरफेस के साथ अपनी पसंदीदा भाषा में अपनी यात्रा की योजना बनाएं।"
+      },
+      "localInsights": {
+        "title": "स्थानीय अंतर्दृष्टि",
+        "description": "स्थानीय सिफारिशों के साथ छिपे हुए रत्नों और प्रामाणिक अनुभवों की खोज करें।"
+      },
+      "realTimeUpdates": {
+        "title": "रीयल-टाइम अपडेट",
+        "description": "मौसम, कार्यक्रमों और यात्रा स्थितियों पर रीयल-टाइम अपडेट के साथ सूचित रहें।"
+      }
+    },
+    "destinations": {
+      "title": "लोकप्रिय गंतव्य",
+      "subtitle": "भारत के कुछ सबसे प्रिय यात्रा गंतव्यों का अन्वेषण करें"
+    },
+    "cta": {
+      "title": "अपनी सपनों की यात्रा की योजना बनाने के लिए तैयार हैं?",
+      "subtitle": "हजारों यात्रियों से जुड़ें जिन्होंने TripPlannerAI के साथ अपना परफेक्ट यात्रा कार्यक्रम खोजा है। आज ही साइन अप करें और अपनी अगली साहसिक यात्रा की योजना बनाना शुरू करें!",
+      "button": "मुफ्त में शुरू करें"
+    }
+  },
+  "dashboard": {
+    "title": "मेरी यात्राएं",
+    "newTrip": "नई यात्रा की योजना बनाएं",
+    "noTrips": {
+      "title": "आपके पास अभी तक कोई यात्रा नहीं है",
+      "subtitle": "TripPlannerAI के साथ अपनी पहली साहसिक यात्रा की योजना बनाना शुरू करें",
+      "button": "अपनी पहली यात्रा की योजना बनाएं"
+    },
+    "tripCard": {
+      "planning": "योजना बना रहे हैं",
+      "booked": "बुक किया गया",
+      "notBooked": "अभी तक बुक नहीं किया गया",
+      "confirmed": "यात्रा की पुष्टि हो गई",
+      "viewDetails": "विवरण देखें"
+    }
+  },
+  "newTrip": {
+    "title": "अपनी यात्रा की योजना बनाएं",
+    "steps": {
+      "basicDetails": "बुनियादी विवरण",
+      "preferences": "प्राथमिकताएं",
+      "review": "समीक्षा"
+    },
+    "form": {
+      "tripTitle": "यात्रा का शीर्षक",
+      "destination": "गंतव्य",
+      "startDate": "आरंभ तिथि",
+      "endDate": "समाप्ति तिथि",
+      "travelers": "यात्रियों की संख्या",
+      "budget": "बजट (₹)",
+      "interests": "रुचियां",
+      "accommodation": "आवास प्राथमिकताएं",
+      "transportation": "परिवहन प्राथमिकताएं",
+      "dietary": "आहार संबंधी प्रतिबंध",
+      "activityLevel": "गतिविधि स्तर"
+    },
+    "review": {
+      "tripDetails": "यात्रा विवरण",
+      "preferences": "प्राथमिकताएं"
+    },
+    "buttons": {
+      "createTrip": "यात्रा बनाएं",
+      "creatingTrip": "यात्रा बन रही है..."
+    }
+  },
+  "itineraryBuilder": {
+    "title": "यात्रा कार्यक्रम बनाएं",
+    "generateButton": "AI के साथ जनरेट करें",
+    "generatingButton": "जनरेट हो रहा है...",
+    "saveButton": "यात्रा कार्यक्रम सहेजें",
+    "savingButton": "सहेजा जा रहा है...",
+    "generatingTitle": "आपका परफेक्ट यात्रा कार्यक्रम बना रहे हैं",
+    "generatingSubtitle": "हमारा AI आपकी प्राथमिकताओं, स्थानीय आकर्षणों, मौसम पूर्वानुमानों और अधिक का विश्लेषण करके आपकी यात्रा के लिए एक व्यक्तिगत यात्रा कार्यक्रम बना रहा है।",
+    "dayTabs": {
+      "day": "दिन"
+    },
+    "timeOfDay": {
+      "morning": "सुबह",
+      "afternoon": "दोपहर",
+      "evening": "शाम"
+    },
+    "addActivity": "गतिविधि जोड़ें",
+    "noEveningActivities": "कोई शाम की गतिविधियां नहीं हैं",
+    "sections": {
+      "accommodation": "आवास अनुशंसाएं",
+      "transportation": "परिवहन विकल्प"
+    },
+    "preferences": {
+      "title": "अतिरिक्त प्राथमिकताएं",
+      "subtitle": "अतिरिक्त प्राथमिकताओं का चयन करके अपने यात्रा कार्यक्रम जनरेशन को अनुकूलित करें:",
+      "localCuisine": "स्थानीय व्यंजन शामिल करें",
+      "culturalActivities": "सांस्कृतिक गतिविधियां शामिल करें",
+      "natureActivities": "प्रकृति गतिविधियां शामिल करें",
+      "nightlife": "नाइटलाइफ शामिल करें",
+      "budgetFocus": "बजट फोकस",
+      "yes": "हां",
+      "no": "नहीं",
+      "budget": "किफायती",
+      "balanced": "संतुलित",
+      "luxury": "लक्जरी"
+    }
+  },
+  "checkout": {
+    "title": "अपनी बुकिंग पूरी करें",
+    "steps": {
+      "reviewBooking": "बुकिंग की समीक्षा करें",
+      "contactInfo": "संपर्क जानकारी",
+      "payment": "भुगतान"
+    },
+    "bookingSummary": {
+      "title": "बुकिंग सारांश",
+      "tripDetails": "यात्रा विवरण",
+      "destination": "गंतव्य:",
+      "dates": "तिथियां:",
+      "travelers": "यात्री:",
+      "bookingDetails": "बुकिंग विवरण",
+      "accommodation": "आवास",
+      "transportation": "परिवहन",
+      "total": "कुल"
+    },
+    "contactInfo": {
+      "title": "संपर्क जानकारी",
+      "fullName": "पूरा नाम",
+      "email": "ईमेल",
+      "phone": "फोन नंबर"
+    },
+    "payment": {
+      "title": "भुगतान विधि",
+      "cardPayment": "क्रेडिट/डेबिट कार्ड",
+      "cardNumber": "कार्ड नंबर",
+      "cardholderName": "कार्डधारक का नाम",
+      "expiryDate": "समाप्ति तिथि",
+      "cvv": "CVV",
+      "upiPayment": "UPI",
+      "upiId": "UPI आईडी",
+      "netBanking": "नेट बैंकिंग",
+      "selectBank": "बैंक चुनें",
+      "summary": "भुगतान सारांश",
+      "totalAmount": "कुल राशि:",
+      "proceedToPayment": "भुगतान के लिए आगे बढ़ें",
+      "completePayment": "भुगतान पूरा करें",
+      "processing": "प्रोसेसिंग..."
+    }
+  },
+  "bookingConfirmation": {
+    "title": "बुकिंग की पुष्टि हो गई!",
+    "subtitle": "आपकी यात्रा सफलतापूर्वक बुक कर ली गई है।",
+    "bookingReference": "बुकिंग संदर्भ:",
+    "sections": {
+      "tripDetails": "यात्रा विवरण",
+      "destination": "गंतव्य:",
+      "travelDates": "यात्रा तिथियां:",
+      "travelers": "यात्री:",
+      "bookingDate": "बुकिंग तिथि:",
+      "accommodation": "आवास",
+      "type": "प्रकार:",
+      "address": "पता:",
+      "checkIn": "चेक-इन:",
+      "checkOut": "चेक-आउट:",
+      "confirmation": "पुष्टिकरण #:",
+      "transportation": "परिवहन",
+      "provider": "प्रदाता:",
+      "pickupLocation": "पिकअप स्थान:",
+      "pickupDate": "पिकअप तिथि:",
+      "returnDate": "वापसी तिथि:",
+      "activities": "गतिविधियां",
+      "date": "तिथि:",
+      "time": "समय:",
+      "location": "स्थान:",
+      "paymentSummary": "भुगतान सारांश",
+      "totalAmountPaid": "कुल भुगतान की गई राशि",
+      "paymentMethod": "भुगतान विधि:",
+      "paymentStatus": "भुगतान स्थिति:"
+    },
+    "actions": {
+      "emailItinerary": "यात्रा कार्यक्रम ईमेल करें",
+      "printItinerary": "यात्रा कार्यक्रम प्रिंट करें",
+      "shareItinerary": "यात्रा कार्यक्रम साझा करें",
+      "backToDashboard": "डैशबोर्ड पर वापस जाएं"
+    }
+  },
+  "profile": {
+    "title": "मेरी प्रोफ़ाइल",
+    "personalInfo": "व्यक्तिगत जानकारी",
+    "travelPreferences": "यात्रा प्राथमिकताएं",
+    "paymentMethods": "भुगतान विधियां",
+    "bookingHistory": "बुकिंग इतिहास",
+    "settings": "सेटिंग्स",
+    "language": "भाषा",
+    "notifications": "सूचनाएं",
+    "darkMode": "डार्क मोड",
+    "saveChanges": "परिवर्तन सहेजें",
+    "savingChanges": "परिवर्तन सहेजे जा रहे हैं..."
+  }
+}
